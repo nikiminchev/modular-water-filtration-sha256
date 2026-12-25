@@ -2,6 +2,9 @@
 
 # Modular Water Filtration
 
+> **The answer in one line:** a research initiative asking when modular water filtration can provide demonstrable public benefit at reasonable lifecycle cost in Sofia Oblast — no household device is presumed necessary. Evidence, scope and licensing below.
+
+
 An independent research initiative exploring when modular water filtration and treatment can provide a demonstrable public benefit at reasonable lifecycle cost.
 
 ## Purpose
