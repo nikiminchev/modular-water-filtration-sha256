@@ -27,3 +27,5 @@ The adopted licensing policy for future cleared contributions is MPL-2.0 for sof
 Business confidentiality, independent validation and legally required safety disclosures must be respected. The public license does not certify performance or provide regulatory permission.
 
 [Български](README.bg.md)
+
+**If not me, who? If not today, when?**
